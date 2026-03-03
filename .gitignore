@@ -1,0 +1,18 @@
+# Xcode user/workspace state
+**/xcuserdata/
+*.xcuserstate
+
+# Build products
+DerivedData/
+.build/
+
+# macOS
+.DS_Store
+
+# Sensitive material
+*.p12
+*.mobileprovision
+*.cer
+*.key
+*.pem
+*.p8

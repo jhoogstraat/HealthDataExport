@@ -1,0 +1,24 @@
+{
+  "originHash" : "3d1e885e5210d2d9ff57f8c5086579e0d427e9eced8ae8783cc1fb7271e0fe02",
+  "pins" : [
+    {
+      "identity" : "fhirmodels",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/FHIRModels.git",
+      "state" : {
+        "revision" : "a05392269b630a8d661bda720d149fee2f0257e2",
+        "version" : "0.8.0"
+      }
+    },
+    {
+      "identity" : "healthkitonfhir",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/StanfordBDHG/HealthKitOnFHIR",
+      "state" : {
+        "revision" : "f866f864ac85cc8d0cdba49772d42ae077361f41",
+        "version" : "1.2.1"
+      }
+    }
+  ],
+  "version" : 3
+}
